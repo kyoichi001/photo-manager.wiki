@@ -1,1 +1,5 @@
-Welcome to the photo-manager wiki!
+# 概要
+Photo Manager(仮称)は画像をローカルで管理するためのアセット管理ソフトです。
+
+## 計画
+
